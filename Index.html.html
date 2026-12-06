@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" __gcrremoteframetoken="92052e51e60d34fa12a618e992bdfc05"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Wendel S. Jandayan | Personal Website</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest" crossorigin="anonymous"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle scrollbar and visualizer animations */
+        body {
+            background-color: #090d16;
+            color: #f8fafc;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(6, 182, 212, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 45%);
+            background-attachment: fixed;
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(148, 163, 184, 0.14);
+        }
+
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .glass-card-hover:hover {
+            transform: translateY(-4px);
+            border-color: rgba(6, 182, 212, 0.45);
+            box-shadow: 0 20px 35px -15px rgba(6, 182, 212, 0.2);
+        }
+
+        /* Equalizer animation for built-in synth player */
+        .eq-bar {
+            width: 3px;
+            border-radius: 9999px;
+            background: linear-gradient(to top, #06b6d4, #f59e0b);
+            transition: height 0.2s ease;
+        }
+
+        .playing .eq-bar:nth-child(1) { animation: eqBounce 0.7s ease-in-out infinite alternate; }
+        .playing .eq-bar:nth-child(2) { animation: eqBounce 0.5s ease-in-out 0.15s infinite alternate; }
+        .playing .eq-bar:nth-child(3) { animation: eqBounce 0.85s ease-in-out 0.3s infinite alternate; }
+        .playing .eq-bar:nth-child(4) { animation: eqBounce 0.6s ease-in-out 0.1s infinite alternate; }
+        .playing .eq-bar:nth-child(5) { animation: eqBounce 0.75s ease-in-out 0.25s infinite alternate; }
+
+        @keyframes eqBounce {
+            0% { height: 4px; }
+            100% { height: 18px; }
+        }
+
+        /* Editable mode visual cues */
+        .edit-mode [contenteditable="true"] {
+            outline: 2px dashed rgba(245, 158, 11, 0.75);
+            outline-offset: 4px;
+            border-radius: 8px;
+            background: rgba(245, 158, 11, 0.06);
+            padding: 2px 6px;
+        }
+
+        /* Smooth page transitions */
+        .page-view {
+            animation: fadeSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Plus Jakarta Sans", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:"JetBrains Mono", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-left-\[33px\]{left:-33px}.-right-24{right:-6rem}.-top-24{top:-6rem}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0px}.top-6{top:1.5rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.ml-2{margin-left:0.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-auto{margin-top:auto}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-72{height:18rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-72{width:18rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.flex-grow{flex-grow:1}.translate-y-24{--tw-translate-y:6rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes float{0%, 100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.animate-float{animation:float 6s ease-in-out infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[10px\]{border-radius:10px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-cyan-500\/20{border-color:rgb(6 182 212 / 0.2)}.border-cyan-500\/30{border-color:rgb(6 182 212 / 0.3)}.border-cyan-500\/40{border-color:rgb(6 182 212 / 0.4)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-indigo-500\/30{border-color:rgb(99 102 241 / 0.3)}.border-rose-500\/20{border-color:rgb(244 63 94 / 0.2)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/70{border-color:rgb(51 65 85 / 0.7)}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-800\/60{border-color:rgb(30 41 59 / 0.6)}.border-slate-800\/80{border-color:rgb(30 41 59 / 0.8)}.border-slate-800\/90{border-color:rgb(30 41 59 / 0.9)}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-t-amber-400{--tw-border-opacity:1;border-top-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-t-cyan-400{--tw-border-opacity:1;border-top-color:rgb(34 211 238 / var(--tw-border-opacity, 1))}.border-t-emerald-400{--tw-border-opacity:1;border-top-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.border-t-indigo-400{--tw-border-opacity:1;border-top-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-cyan-400{--tw-bg-opacity:1;background-color:rgb(34 211 238 / var(--tw-bg-opacity, 1))}.bg-cyan-500\/10{background-color:rgb(6 182 212 / 0.1)}.bg-cyan-500\/15{background-color:rgb(6 182 212 / 0.15)}.bg-cyan-500\/20{background-color:rgb(6 182 212 / 0.2)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-indigo-500\/10{background-color:rgb(99 102 241 / 0.1)}.bg-indigo-500\/15{background-color:rgb(99 102 241 / 0.15)}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(9 13 22 / var(--tw-bg-opacity, 1))}.bg-slate-950\/60{background-color:rgb(9 13 22 / 0.6)}.bg-slate-950\/80{background-color:rgb(9 13 22 / 0.8)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-cyan-400{--tw-gradient-from:#22d3ee var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 211 238 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-500{--tw-gradient-from:#06b6d4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 23 42 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-sky-300{--tw-gradient-to:rgb(125 211 252 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #7dd3fc var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgb(15 23 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0f172a var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-400{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-sky-600{--tw-gradient-to:#0284c7 var(--tw-gradient-to-position)}.to-slate-800{--tw-gradient-to:#1e293b var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.fill-current{fill:currentColor}.p-2\.5{padding:0.625rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-\[2px\]{padding:2px}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-5{padding-bottom:1.25rem}.pl-6{padding-left:1.5rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.font-mono{font-family:"JetBrains Mono", monospace}.font-sans{font-family:"Plus Jakarta Sans", sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(9 13 22 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-cyan-400{accent-color:#22d3ee}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-cyan-500\/10{--tw-shadow-color:rgb(6 182 212 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-cyan-500\/25{--tw-shadow-color:rgb(6 182 212 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-slate-950{--tw-ring-opacity:1;--tw-ring-color:rgb(9 13 22 / var(--tw-ring-opacity, 1))}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-cyan-500\/30 *::selection{background-color:rgb(6 182 212 / 0.3)}.selection\:text-cyan-200 *::selection{--tw-text-opacity:1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.selection\:bg-cyan-500\/30::selection{background-color:rgb(6 182 212 / 0.3)}.selection\:text-cyan-200::selection{--tw-text-opacity:1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.hover\:bg-cyan-500:hover{--tw-bg-opacity:1;background-color:rgb(6 182 212 / var(--tw-bg-opacity, 1))}.hover\:bg-cyan-500\/30:hover{background-color:rgb(6 182 212 / 0.3)}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800\/70:hover{background-color:rgb(30 41 59 / 0.7)}.hover\:from-cyan-400:hover{--tw-gradient-from:#22d3ee var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 211 238 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-sky-500:hover{--tw-gradient-to:#0ea5e9 var(--tw-gradient-to-position)}.hover\:text-slate-950:hover{--tw-text-opacity:1;color:rgb(9 13 22 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:-translate-y-0\.5{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:translate-x-0\.5{--tw-translate-x:0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:-left-\[41px\]{left:-41px}.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:ml-4{margin-left:1rem}.sm\:inline{display:inline}.sm\:flex{display:flex}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:self-auto{align-self:auto}.sm\:p-10{padding:2.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:pl-8{padding-left:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:block{display:block}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200 edit-mode">
+
+    <!-- Toast Notification Banner (Replaces alert) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform transition-all duration-300 pointer-events-none translate-y-24 opacity-0">
+        <div class="glass-card border-cyan-500/40 px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-3">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
+            <p id="toastMessage" class="text-sm font-medium text-slate-100">Edit Mode ON: Click any highlighted text to customize!</p>
+        </div>
+    </div>
+
+    <!-- Top Navigation & Built-in Music Bar -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand / Identity -->
+            <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-amber-500 p-[2px] shadow-lg shadow-cyan-500/10 group-hover:scale-105 transition-transform">
+                    <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-mono font-bold text-cyan-400 text-sm">
+                        JW
+                    </div>
+                </div>
+                <div>
+                    <span class="block text-sm sm:text-base font-bold text-white tracking-tight group-hover:text-cyan-400 transition-colors">
+                        John Wendel S. Jandayan
+                    </span>
+                    <span class="block text-[11px] font-mono text-slate-400">
+                        TASK SHEET NO. 10 • PERSONAL WEBSITE
+                    </span>
+                </div>
+            </button>
+
+            <!-- Controls: Built-in Ambient Music Player + Edit Mode Toggle -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Background Music Widget (Requirement 1.a: Home Page with music) -->
+                <div id="musicWidget" class="flex items-center gap-2.5 bg-slate-900/90 border border-slate-700/70 px-3 py-1.5 rounded-2xl">
+                    <button id="musicToggleBtn" onclick="toggleMusic()" aria-label="Play or Pause Background Music" class="w-8 h-8 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="play" aria-hidden="true" id="musicIcon" class="lucide lucide-play w-4 h-4 fill-current"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg>
+                    </button>
+
+                    <div class="hidden sm:flex flex-col">
+                        <span class="text-[11px] font-semibold text-slate-200 leading-tight">Lo-Fi Circuit Chill</span>
+                        <span id="musicStatus" class="text-[10px] font-mono text-slate-400">Click play for music</span>
+                    </div>
+
+                    <!-- Visualizer Bars -->
+                    <div id="eqVisualizer" class="flex items-end gap-0.5 h-5 px-1">
+                        <span class="eq-bar h-1.5"></span>
+                        <span class="eq-bar h-2.5"></span>
+                        <span class="eq-bar h-1.5"></span>
+                        <span class="eq-bar h-3"></span>
+                        <span class="eq-bar h-1.5"></span>
+                    </div>
+
+                    <!-- Volume Slider -->
+                    <input id="volumeSlider" type="range" min="0" max="1" step="0.05" value="0.35" oninput="updateVolume(this.value)" title="Volume" class="hidden md:block w-16 accent-cyan-400 cursor-pointer h-1 bg-slate-700 rounded-lg">
+                </div>
+
+                <!-- Customize / Edit Toggle Button -->
+                <button id="editToggleBtn" onclick="toggleEditMode()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800/90 hover:bg-slate-700 text-slate-200 border border-slate-700/80 transition-all border-amber-400 bg-amber-500/20 text-amber-300" title="Click to edit any text directly on the page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" aria-hidden="true" class="lucide lucide-pencil w-3.5 h-3.5 text-amber-400"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                    <span id="editBtnLabel" class="hidden sm:inline">Done Editing</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Quick Sub-page Navigation Strip -->
+        <nav aria-label="Main Page Navigation" class="border-t border-slate-800/60 bg-slate-950/60 overflow-x-auto">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center gap-1 sm:gap-2 py-2 text-xs font-medium whitespace-nowrap">
+                <button onclick="navigateTo('home')" data-nav="home" class="nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70">
+                    Home
+                </button>
+                <button onclick="navigateTo('myself')" data-nav="myself" class="nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70">
+                    i. All About Myself
+                </button>
+                <button onclick="navigateTo('passion')" data-nav="passion" class="nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70">
+                    ii. Passion
+                </button>
+                <button onclick="navigateTo('family')" data-nav="family" class="nav-pill px-3 py-1.5 rounded-xl transition-colors bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                    iii. Family
+                </button>
+                <button onclick="navigateTo('journey')" data-nav="journey" class="nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70">
+                    iv. Journey
+                </button>
+                <button onclick="navigateTo('future')" data-nav="future" class="nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70">
+                    v. Future Plan
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
+
+        <!-- ========================================================= -->
+        <!-- PAGE 0: HOME PAGE (Music, Philosophy, & Links to 5 Pages) -->
+        <!-- ========================================================= -->
+        <section id="page-home" class="page-view space-y-10 hidden">
+            <!-- Hero Section -->
+            <div class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+                <!-- Decorative background glow -->
+                <div class="absolute -top-24 -right-24 w-72 h-72 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Left Intro -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono">
+                            <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+                            <span>WELCOME TO MY PERSONAL SPACE</span>
+                        </div>
+
+                        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight editable" contenteditable="true">
+                            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-amber-400">John Wendel S. Jandayan</span>
+                        </h1>
+
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed editable" contenteditable="true">
+                            A dedicated <strong class="text-white">Bachelor of Industrial Technology Major in Electronics</strong> student at <strong class="text-cyan-300">Marikina Polytechnic College</strong>, residing in Concepcion Uno, Marikina City. Passionate about circuit design, computer hardware, two-wheel rides, and continuous personal growth.
+                        </p>
+
+                        <!-- Quick Audio Prompt Button -->
+                        <div class="flex flex-wrap items-center gap-3 pt-1">
+                            <button onclick="toggleMusic()" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-sky-600 hover:from-cyan-400 hover:to-sky-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 transition-all">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="headphones" aria-hidden="true" class="lucide lucide-headphones w-4 h-4"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path></svg>
+                                <span>Play / Pause Background Music</span>
+                            </button>
+                            <button onclick="navigateTo('myself')" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-slate-800/90 hover:bg-slate-700 text-white font-semibold text-sm border border-slate-700 transition-all">
+                                <span>Explore My Story</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4 text-cyan-400"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Philosophy Card (Requirement 1.a: Philosophy in life / quote) -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 border border-amber-500/30 p-6 sm:p-8 shadow-2xl relative animate-float">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-mono uppercase tracking-widest text-amber-400 font-semibold">
+                                    My Philosophy in Life
+                                </span>
+                                <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-5 h-5"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+                                </div>
+                            </div>
+
+                            <blockquote class="text-xl sm:text-2xl font-extrabold text-white leading-snug tracking-tight mb-4 editable" contenteditable="true">
+                                “Don't stop when you're tired, Stop when you're done.”
+                            </blockquote>
+
+                            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed editable" contenteditable="true">
+                                Every soldered circuit, every late-night study session, and every kilometer on the road reminds me that discipline and persistence turn challenges into milestones.
+                            </p>
+
+                            <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400 font-mono">
+                                <span>— John Wendel S. Jandayan</span>
+                                <span class="text-cyan-400">BIT - Electronics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Required Sub-pages Directory (Requirement 1.a.i - 1.a.v) -->
+            <div class="space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-white">Explore My Pages</h2>
+                        <p class="text-sm text-slate-400">Select any section below to open its dedicated page.</p>
+                    </div>
+                    <span class="text-xs font-mono text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 px-3 py-1 rounded-full self-start sm:self-auto">
+                        5 Pages • Click to Navigate
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- Link i: All About Myself -->
+                    <button onclick="navigateTo('myself')" class="glass-card glass-card-hover rounded-3xl p-6 text-left group flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-400 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-check" aria-hidden="true" class="lucide lucide-user-check w-6 h-6"><path d="m16 11 2 2 4-4"></path><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                                </div>
+                                <span class="text-xs font-mono text-slate-500 group-hover:text-cyan-400 transition-colors">PAGE 01</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                                i. All About Myself
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Personal profile, developmental milestones, academic background at MPC, and my favorite everyday memories.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-cyan-400">
+                            <span>Open Page</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                        </div>
+                    </button>
+
+                    <!-- Link ii: Passion -->
+                    <button onclick="navigateTo('passion')" class="glass-card glass-card-hover rounded-3xl p-6 text-left group flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" aria-hidden="true" class="lucide lucide-cpu w-6 h-6"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                                </div>
+                                <span class="text-xs font-mono text-slate-500 group-hover:text-amber-400 transition-colors">PAGE 02</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-amber-300 transition-colors mb-2">
+                                ii. Passion
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Electronics &amp; PC hardware troubleshooting, motorcycle riding &amp; builds, sketching/drawing, and online gaming.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-amber-400">
+                            <span>Open Page</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                        </div>
+                    </button>
+
+                    <!-- Link iii: Family -->
+                    <button onclick="navigateTo('family')" class="glass-card glass-card-hover rounded-3xl p-6 text-left group flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-2xl bg-rose-500/15 border border-rose-500/30 text-rose-400 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart-handshake" aria-hidden="true" class="lucide lucide-heart-handshake w-6 h-6"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"></path></svg>
+                                </div>
+                                <span class="text-xs font-mono text-slate-500 group-hover:text-rose-400 transition-colors">PAGE 03</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-rose-300 transition-colors mb-2">
+                                iii. Family
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                My anchor and inspiration—cherished moments, sibling bonds, family trips, and our beloved pets at home.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-rose-400">
+                            <span>Open Page</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                        </div>
+                    </button>
+
+                    <!-- Link iv: Journey -->
+                    <button onclick="navigateTo('journey')" class="glass-card glass-card-hover rounded-3xl p-6 text-left group flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin w-6 h-6"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="text-xs font-mono text-slate-500 group-hover:text-emerald-400 transition-colors">PAGE 04</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">
+                                iv. Journey
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Step-by-step timeline from Senior High School, cycling trails, college life, to my 600-hour OJT at PCWorth.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-emerald-400">
+                            <span>Open Page</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                        </div>
+                    </button>
+
+                    <!-- Link v: Future Plan -->
+                    <button onclick="navigateTo('future')" class="glass-card glass-card-hover rounded-3xl p-6 text-left group flex flex-col justify-between sm:col-span-2 lg:col-span-2">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-500/30 text-indigo-400 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" aria-hidden="true" class="lucide lucide-rocket w-6 h-6"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"></path><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"></path></svg>
+                                </div>
+                                <span class="text-xs font-mono text-slate-500 group-hover:text-indigo-400 transition-colors">PAGE 05</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-indigo-300 transition-colors mb-2">
+                                v. Future Plan
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                My roadmap after graduation—earning my degree in Electronics Technology, building a career in hardware engineering and technical entrepreneurship, and giving back to my family.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-indigo-400">
+                            <span>Open Page</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SUB-PAGE i: ALL ABOUT MYSELF                              -->
+        <!-- ========================================================= -->
+        <section id="page-myself" class="page-view hidden space-y-8">
+            <!-- Top Back Button (Requirement 1.b) -->
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 text-cyan-300 border border-cyan-500/30 font-semibold text-sm transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+                <span class="text-xs font-mono text-slate-400">SECTION I OF V • ALL ABOUT MYSELF</span>
+            </div>
+
+            <!-- Page Header & Bio Card -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="border-b border-slate-800 pb-5">
+                    <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Personal Profile &amp; Milestones</span>
+                    <h1 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">All About Myself</h1>
+                    <p class="text-slate-400 text-sm sm:text-base mt-2 editable" contenteditable="true">
+                        Getting to know who I am, where I come from, the milestones that shaped me, and the memories I treasure most.
+                    </p>
+                </div>
+
+                <!-- Personal Information Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-start gap-3.5">
+                        <div class="p-2.5 rounded-xl bg-cyan-500/15 text-cyan-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="id-card" aria-hidden="true" class="lucide lucide-id-card w-5 h-5"><path d="M13 19a4 4 0 0 0-8 0"></path><path d="M16 10h2"></path><path d="M16 14h2"></path><circle cx="9" cy="12" r="3"></circle><rect x="2" y="5" width="20" height="14" rx="2"></rect></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-slate-400">FULL NAME</span>
+                            <p class="font-bold text-white editable" contenteditable="true">John Wendel S. Jandayan</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-start gap-3.5">
+                        <div class="p-2.5 rounded-xl bg-amber-500/15 text-amber-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar" aria-hidden="true" class="lucide lucide-calendar w-5 h-5"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-slate-400">BIRTHDAY</span>
+                            <p class="font-bold text-white editable" contenteditable="true">October 15, 2002</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-start gap-3.5">
+                        <div class="p-2.5 rounded-xl bg-emerald-500/15 text-emerald-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" aria-hidden="true" class="lucide lucide-graduation-cap w-5 h-5"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-slate-400">PROGRAM &amp; SCHOOL</span>
+                            <p class="font-bold text-white editable" contenteditable="true">Bachelor of Industrial Technology Major in Electronics</p>
+                            <p class="text-xs text-slate-400 editable" contenteditable="true">Marikina Polytechnic College (MPC)</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-start gap-3.5">
+                        <div class="p-2.5 rounded-xl bg-rose-500/15 text-rose-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="home" aria-hidden="true" class="lucide lucide-home w-5 h-5"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-slate-400">HOMETOWN</span>
+                            <p class="font-bold text-white editable" contenteditable="true">Concepcion Uno, Marikina City</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Developmental Milestones & Favorite Memories -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Developmental Milestones -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="award" aria-hidden="true" class="lucide lucide-award w-5 h-5"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+                        </div>
+                        <h2 class="text-xl font-bold text-white">Developmental Milestones</h2>
+                    </div>
+
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-cyan-300 block mb-1">Academic Growth &amp; Technical Foundation</strong>
+                            Successfully completed Senior High School and stepped into higher technical education at Marikina Polytechnic College, mastering circuit diagnostics, soldering, and electronic systems.
+                        </li>
+                        <li class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-cyan-300 block mb-1">Independence &amp; Road Responsibility</strong>
+                            Earned my official LTO driver's license, mastering defensive riding and motorcycle maintenance while exploring routes across Metro Manila and nearby provinces.
+                        </li>
+                        <li class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-cyan-300 block mb-1">600-Hour Industry Internship (2026)</strong>
+                            Completed 600 hours of hands-on On-the-Job Training at PCWorth, applying hardware troubleshooting, PC assembly, and technical customer support in a real-world environment.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Favorite Memories & Highlights -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" aria-hidden="true" class="lucide lucide-sparkles w-5 h-5"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                        </div>
+                        <h2 class="text-xl font-bold text-white">Favorite Memories &amp; Highlights</h2>
+                    </div>
+
+                    <div class="space-y-3 text-sm text-slate-300">
+                        <div class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-amber-300 block mb-1">Long Rides &amp; Scenic Stops</strong>
+                            Early morning rides with friends, feeling the cool breeze and taking short breaks at scenic viewpoints after busy school weeks.
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-amber-300 block mb-1">Lab Breakthroughs at MPC</strong>
+                            The satisfaction of powering up a custom PCB or troubleshooting a complex electronics circuit project and seeing it work cleanly on the first test.
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-900/70 border border-slate-800/90 editable" contenteditable="true">
+                            <strong class="text-amber-300 block mb-1">Simple Weekend Wins</strong>
+                            Unwinding at home after completing internship hours—playing online games, sketching new ideas, and spending time with family and pets.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Back Button (Requirement 1.b) -->
+            <div class="pt-2 flex justify-center">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 text-cyan-300 border border-cyan-500/30 font-bold text-sm transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SUB-PAGE ii: PASSION                                      -->
+        <!-- ========================================================= -->
+        <section id="page-passion" class="page-view hidden space-y-8">
+            <!-- Top Back Button -->
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-amber-300 border border-amber-500/30 font-semibold text-sm transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+                <span class="text-xs font-mono text-slate-400">SECTION II OF V • PASSION</span>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-8">
+                <span class="text-xs font-mono text-amber-400 uppercase tracking-wider">What Drives Me Every Day</span>
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">My Passions &amp; Interests</h1>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-3xl editable" contenteditable="true">
+                    Beyond academics, these are the crafts, hobbies, and technical pursuits that fuel my creativity, sharpen my problem-solving skills, and keep me inspired.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Passion 1: Electronics & Computer Hardware -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4 border-t-2 border-t-cyan-400">
+                    <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" aria-hidden="true" class="lucide lucide-cpu w-6 h-6"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300">CORE CRAFT</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">Electronics &amp; Computer Hardware</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        As a BIT Electronics major, I love understanding how circuits, microcontrollers, and PC components work together. From diagnosing board-level faults and soldering to building and optimizing custom desktop rigs, hands-on technical troubleshooting is my true strength.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Circuit Troubleshooting</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">PC Assembly</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Soldering &amp; Diagnostics</span>
+                    </div>
+                </div>
+
+                <!-- Passion 2: Motorcycle Riding & Customization -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4 border-t-2 border-t-amber-400">
+                    <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gauge" aria-hidden="true" class="lucide lucide-gauge w-6 h-6"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-amber-500/10 text-amber-300">TWO WHEELS</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">Motorcycle Riding &amp; Clean Builds</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Riding my Honda Click 125 v3 gives me a sense of freedom and focus. I enjoy keeping my bike clean, learning about preventive maintenance, upgrading functional parts responsibly, and going on scenic weekend rides.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Honda Click 125 v3</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Defensive Riding</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Bike Maintenance</span>
+                    </div>
+                </div>
+
+                <!-- Passion 3: Drawing & Sketching -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4 border-t-2 border-t-emerald-400">
+                    <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pen-tool" aria-hidden="true" class="lucide lucide-pen-tool w-6 h-6"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18"></path><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z"></path><path d="m3 3 6.586 6.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-300">CREATIVE OUTLET</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">Drawing &amp; Visual Sketching</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Sketching allows me to translate ideas onto paper with patience and attention to detail—a skill that also helps me when drafting technical schematics, wiring diagrams, and layout designs.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Freehand Sketching</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Technical Drafting</span>
+                    </div>
+                </div>
+
+                <!-- Passion 4: Online Gaming -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4 border-t-2 border-t-indigo-400">
+                    <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gamepad-2" aria-hidden="true" class="lucide lucide-gamepad-2 w-6 h-6"><line x1="6" x2="10" y1="11" y2="11"></line><line x1="8" x2="8" y1="9" y2="13"></line><line x1="15" x2="15.01" y1="12" y2="12"></line><line x1="18" x2="18.01" y1="10" y2="10"></line><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5"></path></svg>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-300">RECREATION</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">Competitive &amp; Co-op Online Gaming</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Gaming is my go-to way to recharge and stay connected with friends. It sharpens quick decision-making, teamwork, and strategic thinking after long hours of studying or lab work.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Team Strategy</span>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">Stress Relief</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Back Button -->
+            <div class="pt-2 flex justify-center">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-amber-300 border border-amber-500/30 font-bold text-sm transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SUB-PAGE iii: FAMILY                                      -->
+        <!-- ========================================================= -->
+        <section id="page-family" class="page-view space-y-8" style="">
+            <!-- Top Back Button -->
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-rose-500 hover:text-white text-rose-300 border border-rose-500/30 font-semibold text-sm transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+                <span class="text-xs font-mono text-slate-400">SECTION III OF V • FAMILY</span>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-4">
+                <span class="text-xs font-mono text-rose-400 uppercase tracking-wider">My Foundation &amp; Inspiration</span>
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-white">My Family &amp; Loved Ones</h1>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl editable" contenteditable="true">
+                    Everything I work hard for starts with my family. Their unconditional support, guidance, and sacrifices inspire me to finish my studies and build a stable future where I can give back to them.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Family Pillar 1 -->
+                <div class="glass-card rounded-3xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart" aria-hidden="true" class="lucide lucide-heart w-5 h-5"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path></svg>
+                    </div>
+                    <h2 class="text-lg font-bold text-white editable" contenteditable="true">Parents &amp; Home Values</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Raised in Concepcion Uno, Marikina City, my mother Teofila Jandayan and my Father Diosdado Jandayan, taught me the value of humility, hard work, respect, and perseverance—lessons I carry with me in school and in the workplace.
+                    </p>
+                </div>
+
+                <!-- Family Pillar 2 -->
+                <div class="glass-card rounded-3xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" aria-hidden="true" class="lucide lucide-users w-5 h-5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h2 class="text-lg font-bold text-white editable" contenteditable="true">Sibling Bond &amp; Celebrations</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        From sharing everyday laughs at home with my &nbsp;brother Carl and sister Ate Dara to celebrating family milestones and memorable trips like Bohol, every moment together strengthens our bond.
+                    </p>
+                </div>
+
+                <!-- Family Pillar 3 -->
+                <div class="glass-card rounded-3xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="paw-print" aria-hidden="true" class="lucide lucide-paw-print w-5 h-5"><circle cx="11" cy="4" r="2"></circle><circle cx="18" cy="8" r="2"></circle><circle cx="20" cy="16" r="2"></circle><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z"></path></svg>
+                    </div>
+                    <h2 class="text-lg font-bold text-white editable" contenteditable="true">Our Furry Family Members</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Home wouldn't feel complete without our pets—especially our loyal dog Mikmik and our pet cats, who always bring comfort, energy, and stress relief after a tiring day.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Interactive Family Appreciation Note Box -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 border border-rose-500/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div class="space-y-2">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-square-heart" aria-hidden="true" class="lucide lucide-message-square-heart w-5 h-5 text-rose-400"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path><path d="M7.5 9.5c0 .687.265 1.383.697 1.844l3.009 3.264a1.14 1.14 0 0 0 .407.314 1 1 0 0 0 .783-.004 1.14 1.14 0 0 0 .398-.31l3.008-3.264A2.77 2.77 0 0 0 16.5 9.5 2.5 2.5 0 0 0 12 8a2.5 2.5 0 0 0-4.5 1.5"></path></svg>
+                        <span>A Message of Gratitude</span>
+                    </h3>
+                    <p class="text-sm text-slate-300 italic editable" contenteditable="true">
+                        “Thank you for always believing in me, supporting my dreams in Electronics Technology, and reminding me never to give up when things get tough.”
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Back Button -->
+            <div class="pt-2 flex justify-center">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-800 hover:bg-rose-500 hover:text-white text-rose-300 border border-rose-500/30 font-bold text-sm transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SUB-PAGE iv: JOURNEY                                      -->
+        <!-- ========================================================= -->
+        <section id="page-journey" class="page-view hidden space-y-8">
+            <!-- Top Back Button -->
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-emerald-500 hover:text-slate-950 text-emerald-300 border border-emerald-500/30 font-semibold text-sm transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+                <span class="text-xs font-mono text-slate-400">SECTION IV OF V • JOURNEY</span>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-8">
+                <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Milestones &amp; Growth Timeline</span>
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">My Personal &amp; Academic Journey</h1>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-3xl editable" contenteditable="true">
+                    A look back at the chapters, experiences, and hard work that brought me to where I am today.
+                </p>
+            </div>
+
+            <!-- Vertical Timeline -->
+            <div class="relative pl-6 sm:pl-8 border-l-2 border-slate-800 space-y-8 ml-2 sm:ml-4">
+                <!-- Timeline Item 1 -->
+                <div class="relative glass-card rounded-3xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-emerald-400 ring-4 ring-slate-950"></span>
+                    <span class="text-xs font-mono text-emerald-400 font-semibold">CHAPTER 01 • HIGH SCHOOL FOUNDATION</span>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mt-1 editable" contenteditable="true">Senior High School Graduation</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed editable" contenteditable="true">
+                        Completed my Senior High School journey, building the academic discipline and curiosity in technology that inspired me to pursue an industrial technology degree.
+                    </p>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="relative glass-card rounded-3xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-cyan-400 ring-4 ring-slate-950"></span>
+                    <span class="text-xs font-mono text-cyan-400 font-semibold">CHAPTER 02 • ENTERING MARIKINA POLYTECHNIC COLLEGE</span>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mt-1 editable" contenteditable="true">Bachelor of Industrial Technology – Electronics</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed editable" contenteditable="true">
+                        Enrolled at Marikina Polytechnic College (MPC), diving deep into analog and digital electronics, PCB fabrication, instrumentation, and industrial systems.
+                    </p>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="relative glass-card rounded-3xl p-6">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-amber-400 ring-4 ring-slate-950"></span>
+                    <span class="text-xs font-mono text-amber-400 font-semibold">CHAPTER 03 • FITNESS &amp; NEW HORIZONS</span>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mt-1 editable" contenteditable="true">From Cycling Trails to Two-Wheel Rides</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed editable" contenteditable="true">
+                        Started with long cycling rides around Marikina and Taguig to build endurance, eventually earning my LTO license and transitioning to motorcycle rides with my Honda Click 125 v3.
+                    </p>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="relative glass-card rounded-3xl p-6 border border-emerald-500/30">
+                    <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-emerald-400 ring-4 ring-slate-950 animate-pulse"></span>
+                    <span class="text-xs font-mono text-emerald-400 font-semibold">CHAPTER 04 • 2026 INDUSTRY EXPERIENCE</span>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mt-1 editable" contenteditable="true">600-Hour Internship at PCWorth</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed editable" contenteditable="true">
+                        Successfully completed 600 hours of On-the-Job Training at PCWorth—gaining real-world experience in computer hardware diagnostics, assembly, technical teamwork, and professional work ethic.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Back Button -->
+            <div class="pt-2 flex justify-center">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-800 hover:bg-emerald-500 hover:text-slate-950 text-emerald-300 border border-emerald-500/30 font-bold text-sm transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SUB-PAGE v: FUTURE PLAN                                   -->
+        <!-- ========================================================= -->
+        <section id="page-future" class="page-view hidden space-y-8">
+            <!-- Top Back Button -->
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-indigo-500 hover:text-white text-indigo-300 border border-indigo-500/30 font-semibold text-sm transition-all shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+                <span class="text-xs font-mono text-slate-400">SECTION V OF V • FUTURE PLAN</span>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-8">
+                <span class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Vision &amp; Roadmap Ahead</span>
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">My Future Plans</h1>
+                <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-3xl editable" contenteditable="true">
+                    Guided by my motto—<em>“Don't stop when you're tired, Stop when you're done”</em>—here are the goals I am actively working toward over the next few years.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Goal 1 -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/15 text-cyan-300">SHORT-TERM GOAL</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" aria-hidden="true" class="lucide lucide-graduation-cap w-5 h-5 text-cyan-400"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">1. Graduate with Honors &amp; Technical Mastery</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Finish my Bachelor of Industrial Technology Major in Electronics degree at Marikina Polytechnic College with strong academic standing and complete technical competence.
+                    </p>
+                </div>
+
+                <!-- Goal 2 -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-mono bg-amber-500/15 text-amber-300">CAREER GOAL</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="briefcase" aria-hidden="true" class="lucide lucide-briefcase w-5 h-5 text-amber-400"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">2. Build a Career in Electronics &amp; Hardware Tech</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Launch a fulfilling career in electronics engineering support, IT hardware diagnostics, or industrial automation—continuously earning certifications to grow in the tech industry.
+                    </p>
+                </div>
+
+                <!-- Goal 3 -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/15 text-emerald-300">ENTREPRENEURSHIP</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wrench" aria-hidden="true" class="lucide lucide-wrench w-5 h-5 text-emerald-400"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">3. Start My Own Tech &amp; Hardware Shop</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Establish a trusted local repair, custom PC building, and electronics service shop in Marikina City that helps students, gamers, and businesses with reliable tech solutions.
+                    </p>
+                </div>
+
+                <!-- Goal 4 -->
+                <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 rounded-full text-xs font-mono bg-rose-500/15 text-rose-300">LIFE &amp; FAMILY</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart-handshake" aria-hidden="true" class="lucide lucide-heart-handshake w-5 h-5 text-rose-400"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-white editable" contenteditable="true">4. Give Back to My Family &amp; Travel More</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed editable" contenteditable="true">
+                        Provide financial stability for my family, support our household, upgrade my dream touring setup, and explore more destinations across the Philippines with the people I love.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Back Button -->
+            <div class="pt-2 flex justify-center">
+                <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-800 hover:bg-indigo-500 hover:text-white text-indigo-300 border border-indigo-500/30 font-bold text-sm transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" aria-hidden="true" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    <span>Back to Home Page</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/80 py-6 mt-auto">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <p>© 2026 <strong class="text-slate-200">John Wendel S. Jandayan</strong> • BIT Major in Electronics (MPC)</p>
+            <p class="font-mono text-slate-500">Task Sheet No. 10 • Personal Website (Individual)</p>
+        </div>
+    </footer>
+
+    <!-- Application Logic: Navigation, Edit Mode, & Built-in Web Audio Synth Music -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // ---------------------------------------------------------
+        // 1. MULTI-PAGE NAVIGATION SYSTEM (With Back to Home Support)
+        // ---------------------------------------------------------
+        const pages = ['home', 'myself', 'passion', 'family', 'journey', 'future'];
+
+        function navigateTo(pageId) {
+            if (!pages.includes(pageId)) pageId = 'home';
+
+            // Hide all pages and show target page
+            pages.forEach(id => {
+                const el = document.getElementById(`page-${id}`);
+                if (el) {
+                    if (id === pageId) {
+                        el.classList.remove('hidden');
+                        // Re-trigger entrance animation
+                        el.style.animation = 'none';
+                        el.offsetHeight; // force reflow
+                        el.style.animation = null;
+                    } else {
+                        el.classList.add('hidden');
+                    }
+                }
+            });
+
+            // Update active state on navigation pills
+            document.querySelectorAll('.nav-pill').forEach(btn => {
+                const target = btn.getAttribute('data-nav');
+                if (target === pageId) {
+                    btn.className = 'nav-pill px-3 py-1.5 rounded-xl transition-colors bg-cyan-500/20 text-cyan-300 border border-cyan-500/30';
+                } else {
+                    btn.className = 'nav-pill px-3 py-1.5 rounded-xl transition-colors text-slate-400 hover:text-white hover:bg-slate-800/70';
+                }
+            });
+
+            // Scroll smoothly to top of viewport
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ---------------------------------------------------------
+        // 2. INLINE CUSTOMIZE / EDIT TEXT MODE
+        // ---------------------------------------------------------
+        let isEditMode = false;
+
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            const body = document.body;
+            const editables = document.querySelectorAll('.editable');
+            const label = document.getElementById('editBtnLabel');
+            const btn = document.getElementById('editToggleBtn');
+
+            if (isEditMode) {
+                body.classList.add('edit-mode');
+                editables.forEach(el => el.setAttribute('contenteditable', 'true'));
+                label.textContent = 'Done Editing';
+                btn.classList.add('border-amber-400', 'bg-amber-500/20', 'text-amber-300');
+                showToast('Edit Mode ON: Click any highlighted text to customize!');
+            } else {
+                body.classList.remove('edit-mode');
+                editables.forEach(el => el.removeAttribute('contenteditable'));
+                label.textContent = 'Customize Text';
+                btn.classList.remove('border-amber-400', 'bg-amber-500/20', 'text-amber-300');
+                showToast('Changes saved to current session!');
+            }
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMessage');
+            toastMsg.textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        // ---------------------------------------------------------
+        // 3. BUILT-IN AMBIENT LO-FI SYNTH MUSIC (Web Audio API)
+        //    Works 100% offline/online without broken audio URLs
+        // ---------------------------------------------------------
+        let audioCtx = null;
+        let masterGain = null;
+        let isPlaying = false;
+        let chordInterval = null;
+        let currentStep = 0;
+
+        // Warm chill-hop / lo-fi chord progression (Fmaj7 -> Em7 -> Dm7 -> Cmaj7)
+        const chordProgression = [
+            [174.61, 220.00, 261.63, 329.63], // Fmaj7
+            [164.81, 196.00, 246.94, 293.66], // Em7
+            [146.83, 174.61, 220.00, 261.63], // Dm7
+            [130.81, 164.81, 196.00, 246.94]  // Cmaj7
+        ];
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+                masterGain = audioCtx.createGain();
+                const vol = document.getElementById('volumeSlider').value;
+                masterGain.gain.setValueAtTime(parseFloat(vol) * 0.25, audioCtx.currentTime);
+                masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playChillChord(frequencies) {
+            if (!audioCtx || !isPlaying) return;
+            const now = audioCtx.currentTime;
+
+            frequencies.forEach((freq, idx) => {
+                const osc = audioCtx.createOscillator();
+                const noteGain = audioCtx.createGain();
+                const filter = audioCtx.createBiquadFilter();
+
+                // Soft triangle wave for warm electric piano tone
+                osc.type = 'triangle';
+                // Slight gentle arpeggio stagger
+                const startTime = now + idx * 0.06;
+                osc.frequency.setValueAtTime(freq, startTime);
+
+                // Warm low-pass filter
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(950, startTime);
+
+                // Smooth attack & release envelope
+                noteGain.gain.setValueAtTime(0.0001, startTime);
+                noteGain.gain.exponentialRampToValueAtTime(0.18, startTime + 0.25);
+                noteGain.gain.exponentialRampToValueAtTime(0.0001, startTime + 2.3);
+
+                osc.connect(filter);
+                filter.connect(noteGain);
+                noteGain.connect(masterGain);
+
+                osc.start(startTime);
+                osc.stop(startTime + 2.4);
+            });
+        }
+
+        function toggleMusic() {
+            const widget = document.getElementById('musicWidget');
+            const statusText = document.getElementById('musicStatus');
+            const iconBtn = document.getElementById('musicToggleBtn');
+
+            if (!isPlaying) {
+                initAudio();
+                isPlaying = true;
+                widget.classList.add('playing', 'border-cyan-500/50');
+                statusText.textContent = 'Playing ambient synth...';
+                statusText.classList.replace('text-slate-400', 'text-cyan-400');
+                iconBtn.innerHTML = '<i data-lucide="pause" class="w-4 h-4 fill-current"></i>';
+                lucide.createIcons();
+
+                // Play first chord immediately, then loop every 2.4 seconds
+                playChillChord(chordProgression[currentStep % chordProgression.length]);
+                currentStep++;
+                chordInterval = setInterval(() => {
+                    playChillChord(chordProgression[currentStep % chordProgression.length]);
+                    currentStep++;
+                }, 2400);
+
+                showToast('Background music playing');
+            } else {
+                isPlaying = false;
+                clearInterval(chordInterval);
+                widget.classList.remove('playing', 'border-cyan-500/50');
+                statusText.textContent = 'Music paused';
+                statusText.classList.replace('text-cyan-400', 'text-slate-400');
+                iconBtn.innerHTML = '<i data-lucide="play" class="w-4 h-4 fill-current"></i>';
+                lucide.createIcons();
+            }
+        }
+
+        function updateVolume(val) {
+            if (masterGain && audioCtx) {
+                masterGain.gain.setTargetAtTime(parseFloat(val) * 0.25, audioCtx.currentTime, 0.05);
+            }
+        }
+    </script>
+
+</body></html>
